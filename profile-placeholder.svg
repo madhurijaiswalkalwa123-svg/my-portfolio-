@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Profile Photo Placeholder for Madhuri Krishnamohan Jaiswal">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F3FF" />
+      <stop offset="55%" stop-color="#FCE7F3" />
+      <stop offset="100%" stop-color="#EDE9FE" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#bgGrad)" />
+  <circle cx="320" cy="80" r="46" fill="#FBCFE8" opacity="0.55" />
+  <circle cx="75" cy="320" r="56" fill="#DDD6FE" opacity="0.6" />
+  <!-- Minimalist silhouette -->
+  <circle cx="200" cy="148" r="56" fill="url(#accentGrad)" opacity="0.9" />
+  <path d="M98 332c0-58 46-98 102-98s102 40 102 98" fill="url(#accentGrad)" opacity="0.88" />
+  <circle cx="200" cy="148" r="46" fill="#FFFFFF" opacity="0.18" />
+  <!-- Monogram badge -->
+  <rect x="132" y="316" width="136" height="34" rx="17" fill="#FFFFFF" opacity="0.92" />
+  <text x="200" y="338" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#6D28D9">Add Your Photo</text>
+</svg>

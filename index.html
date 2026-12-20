@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madhuri Krishnamohan Jaiswal | Personal Portfolio</title>
+  <meta name="description" content="Personal Portfolio of Madhuri Krishnamohan Jaiswal — B.Sc. IT student at Yashwantrao Chavan College of Arts, Commerce and Science, aspiring Software Developer and Full Stack Web Developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Skip Link for Accessibility -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-container" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" aria-label="Madhuri Jaiswal Home">
+        <span class="brand-monogram" aria-hidden="true">MJ</span>
+        <span class="brand-text">Madhuri<span class="brand-accent">.dev</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-edit-toggle" id="open-editor-btn" title="Customize personal details, projects, and placeholders">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20h9"></path>
+            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+          </svg>
+          <span>Edit</span>
+        </button>
+
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HERO / HOME SECTION ==================== -->
+    <section id="home" class="hero-section">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-availability">Open to Internships, College Projects &amp; Learning Opportunities</span>
+          </div>
+
+          <p class="hero-greeting" id="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title" id="hero-name">Madhuri Krishnamohan Jaiswal</h1>
+          <p class="hero-role" id="hero-role">B.Sc. IT Student &amp; Aspiring Full Stack Web Developer</p>
+          <p class="hero-summary" id="hero-summary">
+            A passionate Bachelor of Science in Information Technology student building a strong foundation in web technologies and working toward becoming a professional Software Developer and Full Stack Web Developer.
+          </p>
+
+          <!-- Quick Editable Meta Badges -->
+          <div class="hero-meta-badges" aria-label="Quick Profile Highlights">
+            <div class="meta-chip">
+              <span class="meta-label">Degree:</span>
+              <span class="meta-value">B.Sc. IT (2027)</span>
+            </div>
+            <div class="meta-chip">
+              <span class="meta-label">Age:</span>
+              <span class="meta-value" id="hero-age">[Add Age]</span>
+              <button type="button" class="inline-edit-chip-btn" data-edit-target="personal" title="Edit Age">✎</button>
+            </div>
+            <div class="meta-chip">
+              <span class="meta-label">Gender:</span>
+              <span class="meta-value" id="hero-gender">Female</span>
+            </div>
+          </div>
+
+          <!-- CTA Buttons -->
+          <div class="hero-cta-group">
+            <button type="button" class="btn btn-primary" id="download-resume-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </button>
+            <a href="#projects" class="btn btn-secondary">
+              <span>View Projects</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+
+          <!-- Social Media Links -->
+          <div class="hero-socials" aria-label="Social Media Links">
+            <span class="socials-label">Connect with me:</span>
+            <div class="social-links-row" id="hero-social-links"></div>
+          </div>
+        </div>
+
+        <!-- Professional Profile Photo Section -->
+        <div class="hero-photo-column reveal">
+          <div class="profile-card-frame">
+            <div class="profile-photo-wrapper">
+              <img id="hero-profile-img" src="assets/profile-placeholder.svg" alt="Madhuri Krishnamohan Jaiswal profile photo" class="profile-photo" />
+              <button type="button" class="photo-edit-overlay" id="quick-photo-edit-btn" title="Update profile photo">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                  <circle cx="12" cy="13" r="4"></circle>
+                </svg>
+                <span>Change Photo</span>
+              </button>
+            </div>
+            <div class="profile-floating-card card-top">
+              <span class="floating-icon" aria-hidden="true">🎓</span>
+              <div>
+                <p class="floating-title">Class of 2027</p>
+                <p class="floating-sub">B.Sc. Information Technology</p>
+              </div>
+            </div>
+            <div class="profile-floating-card card-bottom">
+              <span class="floating-icon" aria-hidden="true">💻</span>
+              <div>
+                <p class="floating-title">Career Goal</p>
+                <p class="floating-sub">Software &amp; Full Stack Dev</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section id="about" class="section section-tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get To Know Me</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">My background, personal profile, interests, and vision as an aspiring developer.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Narrative & Personality -->
+          <div class="card about-story-card reveal">
+            <div class="card-header-row">
+              <h3 class="card-heading">Who I Am</h3>
+              <button type="button" class="edit-inline-btn" data-edit-target="about">Edit Bio</button>
+            </div>
+            <div id="about-paragraphs" class="about-paragraphs"></div>
+
+            <div class="about-lists-grid">
+              <div>
+                <h4 class="mini-heading">Interests &amp; Passions</h4>
+                <ul id="about-interests" class="pill-list"></ul>
+              </div>
+              <div>
+                <h4 class="mini-heading">Personality &amp; Strengths</h4>
+                <ul id="about-traits" class="pill-list pink-pills"></ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Personal Profile Card + Career Goal Card -->
+          <div class="about-side-stack">
+            <div class="card personal-info-card reveal">
+              <div class="card-header-row">
+                <h3 class="card-heading">Personal Profile</h3>
+                <button type="button" class="edit-inline-btn" data-edit-target="personal">Edit Info</button>
+              </div>
+              <dl class="info-list" id="personal-info-list"></dl>
+            </div>
+
+            <div class="card career-goal-card reveal">
+              <div class="goal-badge">Career Vision</div>
+              <h3 class="goal-title" id="career-goal-title">Aspiring Software Developer &amp; Full Stack Web Developer</h3>
+              <p class="goal-text" id="career-goal-desc"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION SECTION ==================== -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Academic Journey</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">My academic foundation in Information Technology and ongoing learning.</p>
+        </div>
+
+        <div class="section-toolbar reveal">
+          <button type="button" class="btn btn-sm btn-secondary" data-edit-target="education">+ Edit Education Details</button>
+        </div>
+
+        <div class="education-timeline" id="education-list"></div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section id="skills" class="section section-tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Technical Foundation</span>
+          <h2 class="section-title">Skills &amp; Learning Stack</h2>
+          <p class="section-subtitle">Core web development skills I practice today and full stack capabilities I am actively learning.</p>
+        </div>
+
+        <div class="section-toolbar reveal">
+          <button type="button" class="btn btn-sm btn-secondary" data-edit-target="skills">+ Add / Edit Skills</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Portfolio Showcase</span>
+          <h2 class="section-title">Web Development Projects</h2>
+          <p class="section-subtitle">Editable project slots ready to showcase my builds, screenshots, descriptions, and live demo links.</p>
+        </div>
+
+        <div class="section-toolbar reveal">
+          <button type="button" class="btn btn-sm btn-secondary" data-edit-target="projects">+ Add / Edit Projects</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== PARTICIPATION & ACHIEVEMENTS SECTION ==================== -->
+    <section id="achievements" class="section section-tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Growth &amp; Milestones</span>
+          <h2 class="section-title">My Participation &amp; Achievements</h2>
+          <p class="section-subtitle">Separate sections for college participation, events, certificates, workshops, projects, and achievements — all editable with clear placeholders.</p>
+        </div>
+
+        <!-- Quick Category Jump Pills -->
+        <nav class="subnav-pills reveal" aria-label="Participation and Achievements Subsections">
+          <a href="#college-participation" class="subnav-pill">College Participation</a>
+          <a href="#events-activities" class="subnav-pill">Events &amp; Activities</a>
+          <a href="#certificates-section" class="subnav-pill">Certificates</a>
+          <a href="#workshops-section" class="subnav-pill">Workshops</a>
+          <a href="#projects-summary-section" class="subnav-pill">Projects</a>
+          <a href="#milestones-section" class="subnav-pill">Achievements</a>
+        </nav>
+
+        <!-- 1. College Participation -->
+        <div id="college-participation" class="ach-subsection reveal">
+          <div class="subsection-header">
+            <div class="subsection-title-wrap">
+              <span class="subsection-icon" aria-hidden="true">🏫</span>
+              <div>
+                <h3 class="subsection-title">College Participation</h3>
+                <p class="subsection-desc">Clubs, committees, department initiatives, and campus involvement.</p>
+              </div>
+            </div>
+            <button type="button" class="edit-inline-btn" data-edit-target="collegeParticipation">Add / Edit</button>
+          </div>
+          <div class="cards-grid-2" id="college-participation-grid"></div>
+        </div>
+
+        <!-- 2. Events and Activities -->
+        <div id="events-activities" class="ach-subsection reveal">
+          <div class="subsection-header">
+            <div class="subsection-title-wrap">
+              <span class="subsection-icon" aria-hidden="true">🎉</span>
+              <div>
+                <h3 class="subsection-title">Events &amp; Activities</h3>
+                <p class="subsection-desc">Tech fests, seminars, hackathons, and extracurricular activities.</p>
+              </div>
+            </div>
+            <button type="button" class="edit-inline-btn" data-edit-target="eventsAndActivities">Add / Edit</button>
+          </div>
+          <div class="cards-grid-2" id="events-activities-grid"></div>
+        </div>
+
+        <!-- 3. Certificates -->
+        <div id="certificates-section" class="ach-subsection reveal">
+          <div class="subsection-header">
+            <div class="subsection-title-wrap">
+              <span class="subsection-icon" aria-hidden="true">📜</span>
+              <div>
+                <h3 class="subsection-title">Certificates</h3>
+                <p class="subsection-desc">Verified courses, skill certifications, and training credentials.</p>
+              </div>
+            </div>
+            <button type="button" class="edit-inline-btn" data-edit-target="certificates">Add / Edit</button>
+          </div>
+          <div class="cards-grid-2" id="certificates-grid"></div>
+        </div>
+
+        <!-- 4. Workshops -->
+        <div id="workshops-section" class="ach-subsection reveal">
+          <div class="subsection-header">
+            <div class="subsection-title-wrap">
+              <span class="subsection-icon" aria-hidden="true">🛠️</span>
+              <div>
+                <h3 class="subsection-title">Workshops</h3>
+                <p class="subsection-desc">Hands-on coding sessions, bootcamps, and practical technical workshops.</p>
+              </div>
+            </div>
+            <button type="button" class="edit-inline-btn" data-edit-target="workshops">Add / Edit</button>
+          </div>
+          <div class="cards-grid-2" id="workshops-grid"></div>
+        </div>
+
+        <!-- 5. Projects Highlight (connects Participation & Achievements to Projects) -->
+        <div id="projects-summary-section" class="ach-subsection reveal">
+          <div class="subsection-header">
+            <div class="subsection-title-wrap">
+              <span class="subsection-icon" aria-hidden="true">🚀</span>
+              <div>
+                <h3 class="subsection-title">Projects</h3>
+                <p class="subsection-desc">Summary of web development projects showcased in my portfolio.</p>
+              </div>
+            </div>
+            <a href="#projects" class="edit-inline-btn">View Full Projects ↑</a>
+          </div>
+          <div class="cards-grid-3" id="projects-summary-grid"></div>
+        </div>
+
+        <!-- 6. Achievements -->
+        <div id="milestones-section" class="ach-subsection reveal">
+          <div class="subsection-header">
+            <div class="subsection-title-wrap">
+              <span class="subsection-icon" aria-hidden="true">🏆</span>
+              <div>
+                <h3 class="subsection-title">Achievements</h3>
+                <p class="subsection-desc">Academic honors, competition recognitions, and key milestones.</p>
+              </div>
+            </div>
+            <button type="button" class="edit-inline-btn" data-edit-target="achievements">Add / Edit</button>
+          </div>
+          <div class="cards-grid-2" id="milestones-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-subtitle">Feel free to reach out for internships, collaborations, college projects, or networking.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Info & Socials -->
+          <div class="card contact-info-card reveal">
+            <h3 class="card-heading">Get in Touch</h3>
+            <p class="contact-intro">
+              I am always excited to connect with fellow students, developers, and recruiters as I grow into a Software Developer and Full Stack Web Developer.
+            </p>
+
+            <div class="contact-details-list" id="contact-details-list"></div>
+
+            <div class="contact-socials-box">
+              <h4 class="mini-heading">Social Profiles</h4>
+              <div class="social-links-row" id="contact-social-links"></div>
+            </div>
+          </div>
+
+          <!-- Contact Me Form -->
+          <div class="card contact-form-card reveal">
+            <h3 class="card-heading">Send a Message</h3>
+            <form id="contact-form" novalidate>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="contact-name">Your Name</label>
+                  <input type="text" id="contact-name" name="name" placeholder="Enter your full name" required />
+                  <span class="field-error" id="error-name"></span>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Your Email</label>
+                  <input type="email" id="contact-email" name="email" placeholder="you@example.com" required />
+                  <span class="field-error" id="error-email"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input type="text" id="contact-subject" name="subject" placeholder="Internship / Project Collaboration / Hello" required />
+                <span class="field-error" id="error-subject"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                <span class="field-error" id="error-message"></span>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary btn-full">
+                  <span>Send Message</span>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </button>
+              </div>
+              <div class="form-status-banner" id="form-status-banner" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo footer-logo">
+          <span class="brand-monogram" aria-hidden="true">MJ</span>
+          <span class="brand-text">Madhuri Krishnamohan Jaiswal</span>
+        </a>
+        <p class="footer-tagline">B.Sc. IT Student (Expected 2027) • Aspiring Software Developer &amp; Full Stack Web Developer</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-actions">
+        <div class="social-links-row" id="footer-social-links"></div>
+        <button type="button" class="footer-edit-link" id="footer-open-editor-btn">Customize Portfolio Data</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> Madhuri Krishnamohan Jaiswal. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== RESUME MODAL ==================== -->
+  <div class="modal-backdrop" id="resume-modal" hidden role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <div>
+          <h2 id="resume-modal-title">Resume Preview</h2>
+          <p class="modal-subtitle">Auto-generated from your live portfolio details (ready to print/save as PDF)</p>
+        </div>
+        <button type="button" class="modal-close-btn" id="close-resume-modal" aria-label="Close Resume Preview">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="resume-sheet" id="resume-sheet"></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline" id="download-resume-html-btn">Download HTML Resume</button>
+        <button type="button" class="btn btn-primary" id="print-resume-btn">Print / Save as PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PORTFOLIO EDITOR DRAWER ==================== -->
+  <aside class="editor-drawer" id="editor-drawer" hidden aria-label="Portfolio Editor">
+    <div class="editor-panel">
+      <div class="editor-header">
+        <div>
+          <h2>Edit Portfolio</h2>
+          <p>Update your details live. Changes save in this browser and can be exported to <code>js/data.js</code>.</p>
+        </div>
+        <button type="button" class="modal-close-btn" id="close-editor-btn" aria-label="Close Portfolio Editor">&times;</button>
+      </div>
+
+      <div class="editor-tabs" id="editor-tabs" role="tablist">
+        <button type="button" class="editor-tab active" data-tab="personal">Personal</button>
+        <button type="button" class="editor-tab" data-tab="about">About</button>
+        <button type="button" class="editor-tab" data-tab="education">Education</button>
+        <button type="button" class="editor-tab" data-tab="skills">Skills</button>
+        <button type="button" class="editor-tab" data-tab="projects">Projects</button>
+        <button type="button" class="editor-tab" data-tab="collegeParticipation">Participation</button>
+        <button type="button" class="editor-tab" data-tab="eventsAndActivities">Events</button>
+        <button type="button" class="editor-tab" data-tab="certificates">Certificates</button>
+        <button type="button" class="editor-tab" data-tab="workshops">Workshops</button>
+        <button type="button" class="editor-tab" data-tab="achievements">Achievements</button>
+      </div>
+
+      <div class="editor-body" id="editor-body"></div>
+
+      <div class="editor-footer">
+        <button type="button" class="btn btn-sm btn-outline" id="reset-data-btn">Reset Defaults</button>
+        <div class="editor-footer-right">
+          <button type="button" class="btn btn-sm btn-secondary" id="export-data-btn">Export data.js</button>
+          <button type="button" class="btn btn-sm btn-primary" id="save-close-editor-btn">Save &amp; Done</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
